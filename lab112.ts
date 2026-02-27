@@ -1,0 +1,15 @@
+type PointType = {
+  x: number;
+  y: number;
+};
+interface PointInterface {
+  x: number;
+  y: number;
+}
+function printPoint(point: PointType | PointInterface): void {
+  console.log(`x: ${point.x}, y: ${point.y}`);
+}
+const p1: PointType = { x: 15, y: 20 };
+const p2: PointInterface = { x: 25, y: 15 };
+printPoint(p1);
+printPoint(p2);
